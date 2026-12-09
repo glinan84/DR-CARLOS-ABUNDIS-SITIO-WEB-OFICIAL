@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Carlos Abundis | Cirugía Plástica, Estética y Reconstructiva</title>
+
+    <!-- URL Oficial y Vista Previa al Compartir (WhatsApp / Redes Sociales) -->
+    <!-- Sustituye https://www.drcarlosabundis.com/ por tu dominio real al subirlo -->
+    <link rel="canonical" href="https://www.drcarlosabundis.com/">
+    <meta property="og:url" content="https://www.drcarlosabundis.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dr. Carlos Abundis | Cirugía Plástica, Estética y Reconstructiva">
+    <meta property="og:description" content="Atención médica personalizada en Hospital Innovare, Zapopan. Agenda tu cita de valoración.">
+    <meta property="og:image" content="https://www.drcarlosabundis.com/LOGO_DR_CARLOS_ABUNDIS.jpg">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            900: '#002B5B', // Azul rey profundo (fondos principales)
+                            800: '#005A9E', // Azul rey intenso (estilo Visual Studio oscuro)
+                            700: '#007ACC', // Azul rey brillante (tono exacto de VS Code)
+                        },
+                        gold: {
+                            500: '#c5a059',
+                            600: '#b08d47',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- ==========================================
+         BARRA DE NAVEGACIÓN
+    =========================================== -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-32">
+                <!-- Logo / Nombre -->
+                <a href="#inicio" class="flex items-center gap-4">
+                    <img src="LOGO_DR_CARLOS_ABUNDIS.jpg"
+                         alt="Logo Dr. Carlos Abundis"
+                         class="h-28 w-auto rounded-lg object-contain shadow-sm">
+                    <div>
+                        <span class="block font-serif font-bold text-xl text-navy-900 leading-tight">Dr. Carlos Abundis</span>
+                        <span class="block text-xs uppercase tracking-widest text-navy-700 font-semibold">Cirugía Plástica</span>
+                    </div>
+                </a>
+
+                <!-- Menú Escritorio -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#trayectoria" class="hover:text-navy-700 transition">Trayectoria</a>
+                    <a href="#procedimientos" class="hover:text-navy-700 transition">Procedimientos</a>
+                    <a href="#instagram" class="hover:text-navy-700 transition">Instagram</a>
+                    <a href="#hospitales" class="hover:text-navy-700 transition">Hospital Innovare</a>
+                    <a href="#contacto" class="bg-navy-700 hover:bg-navy-800 text-white px-5 py-2.5 rounded-full font-semibold transition shadow-sm">
+                        Agendar Valoración
+                    </a>
+                </nav>
+
+                <!-- Botón Móvil -->
+                <button id="menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2">
+            <a href="#trayectoria" class="block py-2 text-slate-700 font-medium">Trayectoria</a>
+            <a href="#procedimientos" class="block py-2 text-slate-700 font-medium">Procedimientos</a>
+            <a href="#instagram" class="block py-2 text-slate-700 font-medium">Instagram</a>
+            <a href="#hospitales" class="block py-2 text-slate-700 font-medium">Hospital Innovare</a>
+            <a href="#contacto" class="block py-2.5 text-center bg-navy-700 text-white rounded-lg font-semibold">Agendar Valoración</a>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         SECCIÓN HERO (PORTADA)
+    =========================================== -->
+    <section id="inicio" class="pt-36 pb-20 md:pt-44 md:pb-28 bg-gradient-to-br from-navy-900 via-navy-800 to-navy-700 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 border border-white/25 text-white text-xs font-semibold uppercase tracking-wider">
+                        Cirugía Plástica, Estética y Reconstructiva
+                    </span>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                        Armonía natural, precisión quirúrgica y seguridad en cada detalle.
+                    </h1>
+                    <p class="text-blue-100 text-lg max-w-2xl leading-relaxed">
+                        Atención médica personalizada en <strong>Hospital Innovare</strong> enfocada en resultados estéticos equilibrados, protocolos hospitalarios certificados y acompañamiento integral antes, durante y después de tu procedimiento.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#contacto" class="bg-white hover:bg-blue-50 text-navy-900 font-bold px-7 py-3.5 rounded-full text-center transition shadow-lg">
+                            Solicitar Cita de Valoración
+                        </a>
+                        <a href="https://wa.me/523325895572?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20con%20el%20Dr.%20Carlos%20Abundis." target="_blank" rel="noopener noreferrer"
+                           class="border border-white/40 hover:bg-white/15 text-white font-semibold px-7 py-3.5 rounded-full text-center transition">
+                            WhatsApp: 33.2589.5572
+                        </a>
+                    </div>
+                    <!-- Indicadores de confianza -->
+                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/20 max-w-lg">
+                        <div>
+                            <p class="text-2xl font-bold text-white">Certificado</p>
+                            <p class="text-xs text-blue-200">Consejo Mexicano de Cirugía Plástica</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-white">Innovare</p>
+                            <p class="text-xs text-blue-200">Hospital de alta especialidad en Zapopan</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-white">A tu medida</p>
+                            <p class="text-xs text-blue-200">Plan quirúrgico personalizado</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta / Fotografía del Doctor -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md aspect-[4/5] rounded-2xl bg-navy-900 border-2 border-white/30 overflow-hidden shadow-2xl">
+                        <img src="FOTO_DR_CARLOS_ABUNDIS.jpg"
+                             alt="Dr. Carlos Abundis"
+                             class="w-full h-full object-cover object-top">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#143764]/95 via-[#143764]/20 to-transparent flex flex-col justify-end p-6">
+                            <div class="border-l-4 border-sky-400 pl-4">
+                                <p class="font-serif text-2xl font-bold text-white">Dr. Carlos Abundis</p>
+                                <p class="text-sm text-blue-100">Cirujano Plástico, Estético y Reconstructivo</p>
+                                <p class="text-xs text-sky-300 mt-1">Hospital Innovare • Zapopan, Jalisco</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         TRAYECTORIA Y ENFOQUE MÉDICO
+    =========================================== -->
+    <section id="trayectoria" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-5">
+                    <span class="text-xs font-bold uppercase tracking-widest text-navy-700">Trayectoria y Filosofía</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+                        Excelencia médica centrada en el bienestar del paciente
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        El <strong>Dr. Carlos Abundis</strong> combina técnicas quirúrgicas de vanguardia con un criterio estético respetuoso de la anatomía individual de cada paciente, priorizando siempre la seguridad clínica sobre cualquier tendencia pasajera.
+                    </p>
+                    <ul class="space-y-3 pt-2">
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-navy-700/15 text-navy-700 flex items-center justify-center font-bold text-sm mt-0.5">✓</span>
+                            <span class="text-slate-700"><strong>Valoración diagnóstica integral:</strong> Análisis detallado de proporciones, calidad de piel e historial clínico.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-navy-700/15 text-navy-700 flex items-center justify-center font-bold text-sm mt-0.5">✓</span>
+                            <span class="text-slate-700"><strong>Protocolos de seguridad estrictos:</strong> Control de tiempos quirúrgicos y equipo anestesiológico certificado.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-navy-700/15 text-navy-700 flex items-center justify-center font-bold text-sm mt-0.5">✓</span>
+                            <span class="text-slate-700"><strong>Seguimiento postoperatorio cercano:</strong> Acompañamiento continuo desde el egreso hospitalario hasta el alta definitiva.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div class="p-6 rounded-2xl bg-blue-50/50 border border-blue-100">
+                        <div class="text-2xl mb-3">🏥</div>
+                        <h3 class="font-bold text-navy-900 text-lg mb-1">Hospital Innovare</h3>
+                        <p class="text-sm text-slate-600">Intervenciones realizadas en el hospital especializado en cirugía plástica y reconstructiva más reconocido de la región.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-blue-50/50 border border-blue-100">
+                        <div class="text-2xl mb-3">🔬</div>
+                        <h3 class="font-bold text-navy-900 text-lg mb-1">Tecnología e Insumos</h3>
+                        <p class="text-sm text-slate-600">Uso de implantes con trazabilidad internacional, tecnologías de definición y prendas médicas especializadas.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-blue-50/50 border border-blue-100">
+                        <div class="text-2xl mb-3">📋</div>
+                        <h3 class="font-bold text-navy-900 text-lg mb-1">Transparencia Total</h3>
+                        <p class="text-sm text-slate-600">Presupuestos claros desde la primera consulta, detallando honorarios, hospital y cuidados postoperatorios.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-blue-50/50 border border-blue-100">
+                        <div class="text-2xl mb-3">✨</div>
+                        <h3 class="font-bold text-navy-900 text-lg mb-1">Resultados Naturales</h3>
+                        <p class="text-sm text-slate-600">Planificación estética adaptada tanto a pacientes femeninas como masculinos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CATÁLOGO DE PROCEDIMIENTOS (FILTRABLE)
+    =========================================== -->
+    <section id="procedimientos" class="py-20 bg-slate-50 border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-navy-700">Especialidades Quirúrgicas</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Procedimientos</h2>
+                <p class="text-slate-600 mt-3">Selecciona una categoría para conocer los procedimientos realizados en consultorio y quirófano.</p>
+            </div>
+
+            <!-- Botones de Filtro -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button onclick="filtrarProcedimientos('todos')" class="filtro-btn active px-5 py-2.5 rounded-full text-sm font-semibold bg-navy-700 text-white transition shadow-sm" data-cat="todos">
+                    Todos
+                </button>
+                <button onclick="filtrarProcedimientos('busto')" class="filtro-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-300 hover:border-navy-700 transition" data-cat="busto">
+                    Busto y Tórax
+                </button>
+                <button onclick="filtrarProcedimientos('corporal')" class="filtro-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-300 hover:border-navy-700 transition" data-cat="corporal">
+                    Contorno Corporal
+                </button>
+                <button onclick="filtrarProcedimientos('rostro')" class="filtro-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-300 hover:border-navy-700 transition" data-cat="rostro">
+                    Rostro
+                </button>
+            </div>
+
+            <!-- Grid de Tarjetas -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-procedimientos">
+                <!-- Busto / Tórax -->
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="busto">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Busto / Tórax</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Mamoplastia de Aumento</h3>
+                    <p class="text-sm text-slate-600 mt-2">Aumento de volumen y proyección mamaria con implantes de última generación seleccionados según tu tórax.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Mamoplastia de aumento')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="busto">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Busto / Tórax</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Mastopexia (Con o sin implantes)</h3>
+                    <p class="text-sm text-slate-600 mt-2">Levantamiento y remodelación del busto para recuperar firmeza, simetría y posición juvenil.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Mastopexia')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="busto">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Tórax Masculino</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Ginecomastia</h3>
+                    <p class="text-sm text-slate-600 mt-2">Corrección del exceso glandular y graso en el tórax masculino para lograr un contorno pectoral firme y definido.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Ginecomastia')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+
+                <!-- Contorno Corporal -->
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="corporal">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Contorno Corporal</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Lipoescultura 360° / Alta Definición</h3>
+                    <p class="text-sm text-slate-600 mt-2">Remodelación integral de cintura, espalda y abdomen con transferencia estratégica para armonizar la silueta.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Lipoescultura 360°')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="corporal">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Contorno Corporal</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Abdominoplastia (Tummy Tuck)</h3>
+                    <p class="text-sm text-slate-600 mt-2">Reconstrucción de la pared abdominal, reparación de diástasis muscular y retiro de excedente cutáneo.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Abdominoplastia')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="corporal">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Cirugía Combinada</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Mommy Makeover</h3>
+                    <p class="text-sm text-slate-600 mt-2">Plan quirúrgico personalizado para restaurar busto y contorno abdominal posterior al embarazo en un plan seguro.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Mommy Makeover')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+
+                <!-- Rostro -->
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="rostro">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Rostro</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Rinoplastia Estética y Funcional</h3>
+                    <p class="text-sm text-slate-600 mt-2">Armonización del perfil nasal respetando la estructura facial y optimizando la función respiratoria.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Rinoplastia')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="rostro">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Rostro</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Blefaroplastia (Párpados)</h3>
+                    <p class="text-sm text-slate-600 mt-2">Rejuvenecimiento de la mirada mediante la corrección de exceso de piel y bolsas en párpados superiores e inferiores.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Blefaroplastia')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+
+                <div class="proc-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-navy-700/40 transition" data-categoria="rostro">
+                    <span class="text-xs font-semibold text-navy-700 bg-navy-700/10 px-2.5 py-1 rounded-md">Rostro</span>
+                    <h3 class="font-bold text-lg text-navy-900 mt-3">Lifting Facial y Cuello</h3>
+                    <p class="text-sm text-slate-600 mt-2">Reposicionamiento profundo de tejidos faciales y definición cervical para un rejuvenecimiento natural y duradero.</p>
+                    <a href="#contacto" onclick="seleccionarEnFormulario('Lifting facial')" class="inline-block mt-4 text-sm font-semibold text-navy-700 hover:text-navy-900">Cotizar valoración →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN DE INSTAGRAM OFICIAL
+    =========================================== -->
+    <section id="instagram" class="py-20 bg-white border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-navy-700">Comunidad y Contenido Educativo</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Síguenos en Instagram</h2>
+                    <p class="text-slate-600 mt-2">Resuelve dudas frecuentes, conoce el día a día en quirófano y recomendaciones postoperatorias.</p>
+                </div>
+                <a href="https://www.instagram.com/dr.carlosabundis?knvt=MWVnc3k5dXNsMWN4" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2.5 bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 text-white font-semibold px-6 py-3 rounded-full shadow-md hover:opacity-95 transition self-start md:self-auto">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    <span>@dr.carlosabundis</span>
+                </a>
+            </div>
+
+            <!-- Galería estilo Feed de Instagram (4 columnas) -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="https://www.instagram.com/dr.carlosabundis?knvt=MWVnc3k5dXNsMWN4" target="_blank" rel="noopener noreferrer" class="group relative aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" alt="Quirófano y seguridad médica" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+                        <span class="text-xs font-semibold text-sky-300">Seguridad Quirúrgica</span>
+                        <p class="text-xs mt-1">Protocolos hospitalarios certificados en Hospital Innovare.</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/dr.carlosabundis?knvt=MWVnc3k5dXNsMWN4" target="_blank" rel="noopener noreferrer" class="group relative aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=600&q=80" alt="Valoración médica personalizada" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+                        <span class="text-xs font-semibold text-sky-300">Consulta de Valoración</span>
+                        <p class="text-xs mt-1">¿Qué esperar en tu primera cita de diagnóstico?</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/dr.carlosabundis?knvt=MWVnc3k5dXNsMWN4" target="_blank" rel="noopener noreferrer" class="group relative aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=600&q=80" alt="Recuperación postoperatoria" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+                        <span class="text-xs font-semibold text-sky-300">Postoperatorio</span>
+                        <p class="text-xs mt-1">Cuidados clave y drenaje linfático para una recuperación óptima.</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/dr.carlosabundis?knvt=MWVnc3k5dXNsMWN4" target="_blank" rel="noopener noreferrer" class="group relative aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=600&q=80" alt="Preguntas frecuentes" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-navy-900/70 opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-4 text-white">
+                        <span class="text-xs font-semibold text-sky-300">Mitos y Realidades</span>
+                        <p class="text-xs mt-1">Resolvemos tus dudas sobre cirugía combinada y tiempos de reposo.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SEDES HOSPITALARIAS Y CONTACTO
+    =========================================== -->
+    <section id="hospitales" class="py-20 bg-gradient-to-br from-navy-900 to-navy-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12" id="contacto">
+                <!-- Columna Izquierda: Hospital Innovare, Ubicación y WhatsApp -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sky-300">Ubicación y Contacto Directo</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold">Agenda tu cita de valoración</h2>
+                    <p class="text-blue-100 text-sm leading-relaxed">
+                        Atención personalizada en consultorio y procedimientos quirúrgicos en <strong>Hospital Innovare</strong>, Zapopan, Jalisco.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <!-- Ubicación con enlace Google Maps -->
+                        <div class="p-5 rounded-xl bg-white/10 border border-white/15 space-y-2">
+                            <p class="font-bold text-sky-300 text-sm">🏥 Hospital Innovare — Ubicación</p>
+                            <p class="text-sm text-white">Av. Verona 7412, Villa Verona, 45136 Zapopan, Jal.</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Hospital+Innovare+Av.+Verona+7412,+Villa+Verona,+45136+Zapopan,+Jal."
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-300 hover:text-white underline pt-1 transition">
+                                <span>📍 Abrir ubicación en Google Maps</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+
+                        <!-- Contacto WhatsApp Directo -->
+                        <div class="p-5 rounded-xl bg-white/10 border border-white/15 space-y-2">
+                            <p class="font-bold text-sky-300 text-sm">📱 WhatsApp y Citas</p>
+                            <p class="text-sm text-white">33.2589.5572</p>
+                            <a href="https://wa.me/523325895572?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20de%20valoraci%C3%B3n%20con%20el%20Dr.%20Carlos%20Abundis."
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300 hover:text-emerald-200 underline pt-1 transition">
+                                <span>💬 Enviar mensaje directo por WhatsApp</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+
+                        <!-- Horarios -->
+                        <div class="p-5 rounded-xl bg-white/10 border border-white/15">
+                            <p class="font-bold text-sky-300 text-sm">🕒 Horario de Atención</p>
+                            <p class="text-sm text-blue-100 mt-1">Lunes a Viernes: 10:00 AM – 7:00 PM | Sábados: Previa cita.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Formulario Directo a WhatsApp -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white text-slate-800 p-8 rounded-2xl shadow-xl">
+                        <h3 class="font-serif text-2xl font-bold text-navy-900">Solicitar información o cita</h3>
+                        <p class="text-sm text-slate-500 mt-1 mb-6">Completa tus datos y te atenderemos directamente vía WhatsApp.</p>
+
+                        <form id="form-whatsapp" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Nombre completo *</label>
+                                    <input type="text" id="wa-nombre" required placeholder="Ej. Sofía Hernández"
+                                           class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-navy-700">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Teléfono / WhatsApp *</label>
+                                    <input type="tel" id="wa-telefono" required placeholder="Ej. 33 1234 5678"
+                                           class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-navy-700">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Procedimiento de interés</label>
+                                    <select id="wa-procedimiento" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-navy-700 bg-white">
+                                        <option value="Valoración general">Seleccionar procedimiento...</option>
+                                        <option value="Mamoplastia de aumento">Mamoplastia de aumento</option>
+                                        <option value="Mastopexia">Mastopexia (Levantamiento)</option>
+                                        <option value="Lipoescultura 360°">Lipoescultura 360°</option>
+                                        <option value="Abdominoplastia">Abdominoplastia</option>
+                                        <option value="Mommy Makeover">Mommy Makeover</option>
+                                        <option value="Rinoplastia">Rinoplastia</option>
+                                        <option value="Blefaroplastia">Blefaroplastia</option>
+                                        <option value="Ginecomastia">Ginecomastia</option>
+                                        <option value="Lifting facial">Lifting facial</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Modalidad preferida</label>
+                                    <select id="wa-modalidad" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-navy-700 bg-white">
+                                        <option value="Cita presencial en Hospital Innovare">Cita presencial en Hospital Innovare</option>
+                                        <option value="Videollamada (paciente foráneo)">Videollamada (paciente foráneo)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Comentarios o dudas adicionales</label>
+                                <textarea id="wa-mensaje" rows="3" placeholder="Cuéntanos brevemente qué te gustaría mejorar o fechas aproximadas..."
+                                          class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:border-navy-700"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                    class="w-full bg-navy-700 hover:bg-navy-800 text-white font-bold py-3.5 rounded-xl transition shadow-md flex items-center justify-center gap-2">
+                                <span>Enviar solicitud por WhatsApp (33.2589.5572)</span>
+                                <span>↗</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         BOTÓN FLOTANTE DE WHATSAPP
+    =========================================== -->
+    <a href="https://wa.me/523325895572?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20de%20valoraci%C3%B3n%20con%20el%20Dr.%20Carlos%20Abundis."
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp"
+       class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl transition transform hover:scale-105 flex items-center gap-2">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        </svg>
+        <span class="hidden sm:inline text-sm font-bold pr-1">33.2589.5572</span>
+    </a>
+
+    <!-- ==========================================
+         PIE DE PÁGINA
+    =========================================== -->
+    <footer class="bg-slate-950 text-slate-400 py-10 text-xs border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <p class="text-white font-semibold text-sm">Dr. Carlos Abundis — Cirugía Plástica, Estética y Reconstructiva</p>
+                <p class="mt-1">Hospital Innovare • Av. Verona 7412, Villa Verona, 45136 Zapopan, Jal. • Tel/WhatsApp: 33.2589.5572</p>
+                <p class="mt-1 text-slate-500">La información de este sitio es educativa y no sustituye una valoración médica presencial.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+                <button onclick="compartirSitio()" class="bg-navy-700 hover:bg-navy-800 text-white px-4 py-2 rounded-lg font-semibold transition">
+                    🔗 Compartir página web
+                </button>
+                <span class="text-slate-500">
+                    Desarrollado por <span class="text-slate-300 font-semibold">JUPALA</span> • © 2026
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         LÓGICA INTERACTIVA (JAVASCRIPT)
+    =========================================== -->
+    <script>
+        // Menú móvil
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Filtro de categorías de procedimientos
+        function filtrarProcedimientos(categoria) {
+            const tarjetas = document.querySelectorAll('.proc-card');
+            const botones = document.querySelectorAll('.filtro-btn');
+
+            botones.forEach(btn => {
+                if (btn.dataset.cat === categoria) {
+                    btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+                    btn.classList.add('bg-navy-700', 'text-white', 'shadow-sm');
+                } else {
+                    btn.classList.remove('bg-navy-700', 'text-white', 'shadow-sm');
+                    btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+                }
+            });
+
+            tarjetas.forEach(card => {
+                if (categoria === 'todos' || card.dataset.categoria === categoria) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // Autoseleccionar procedimiento al hacer clic en "Cotizar valoración"
+        function seleccionarEnFormulario(nombreProc) {
+            const select = document.getElementById('wa-procedimiento');
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value.toLowerCase().includes(nombreProc.toLowerCase())) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
+        }
+
+        // Compartir sitio web
+        function compartirSitio() {
+            const urlOficial = "https://www.drcarlosabundis.com/"; // <-- Coloca aquí tu URL real al subirlo
+            if (navigator.share) {
+                navigator.share({
+                    title: "Dr. Carlos Abundis | Cirugía Plástica",
+                    text: "Conoce los procedimientos y agenda tu cita de valoración en Hospital Innovare:",
+                    url: urlOficial
+                });
+            } else {
+                navigator.clipboard.writeText(urlOficial);
+                alert("Enlace copiado al portapapeles: " + urlOficial);
+            }
+        }
+
+        // Envío directo a WhatsApp oficial del Dr. Carlos Abundis
+        const TELEFONO_CONSULTORIO = "523325895572";
+
+        document.getElementById('form-whatsapp').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nombre = document.getElementById('wa-nombre').value.trim();
+            const telefono = document.getElementById('wa-telefono').value.trim();
+            const procedimiento = document.getElementById('wa-procedimiento').value;
+            const modalidad = document.getElementById('wa-modalidad').value;
+            const mensajeExtra = document.getElementById('wa-mensaje').value.trim();
+
+            let texto = `Hola, me gustaría agendar una cita de valoración con el *Dr. Carlos Abundis*.\n\n`;
+            texto += `*Nombre:* ${nombre}\n`;
+            texto += `*Teléfono:* ${telefono}\n`;
+            texto += `*Procedimiento de interés:* ${procedimiento}\n`;
+            texto += `*Modalidad:* ${modalidad}\n`;
+            if (mensajeExtra) {
+                texto += `*Comentarios:* ${mensajeExtra}\n`;
+            }
+
+            const url = `https://wa.me/${TELEFONO_CONSULTORIO}?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank');
+        });
+    </script>
+</body>
+</html>
